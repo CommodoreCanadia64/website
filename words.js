@@ -93,7 +93,65 @@ const WORDS = [
  ["Paris",2.35,48.85,"1200s on","sabot","a wooden shoe","The clog of working people."],
  ["Paris",2.35,48.85,"1800s","saboter","to clatter; to botch","To walk noisily in clogs, and so to do work clumsily."],
  ["Paris",2.35,48.85,"about 1900","sabotage","deliberate bad work","Labour activists use it for slowing or spoiling work. The tale of clogs thrown into machines has no good evidence.","The shoe-throwing story is very likely a later invention."],
- ["London",-0.1,51.5,"1910","sabotage","wilful damage","English borrows it from the French strikes."]]}
+ ["London",-0.1,51.5,"1910","sabotage","wilful damage","English borrows it from the French strikes."]]},
+{ w:"sugar", hook:"The word travelled with the crop.", src:"sugar", stops:[
+ ["Northern India",80.9,26.8,"ancient India","śarkarā","grit; ground sugar","A word for gravel does for the gritty sweet stuff made from cane."],
+ ["Persia",51.7,32.65,"about 600","shakar","sugar","Cane and its name move west."],
+ ["Baghdad",44.4,33.3,"800s","sukkar","sugar","Arabic takes it, and Arab growers carry the crop around the Mediterranean."],
+ ["Sicily",13.36,38.12,"Middle Ages","zucchero","sugar","Italian gets it from Arabic."],
+ ["Paris",2.35,48.85,"1100s","sucre","sugar","French has its own shape for it."],
+ ["London",-0.1,51.5,"about 1300","sugre","sugar","English takes the French word. The “sh” sound came later, the spelling stayed."]]},
+{ w:"candy", hook:"A lump of sugar with a long passport.", src:"candy", stops:[
+ ["Northern India",80.9,26.8,"ancient India","khaṇḍa","a piece; lump sugar","From a verb meaning to break into pieces.","A Dravidian origin has also been proposed."],
+ ["Persia",51.7,32.65,"about 600","kand","lump sugar","Persian borrows it."],
+ ["Baghdad",44.4,33.3,"800s","qandī","of rock sugar","Arabic speaks of sukkar qandī, candied sugar."],
+ ["Paris",2.35,48.85,"1200s","sucre candi","candied sugar","French keeps both halves."],
+ ["London",-0.1,51.5,"1300s","sugre candy","crystallised sugar","English later drops the sugar and keeps the candy."]]},
+{ w:"orange", hook:"It lost an n on the way.", src:"orange", stops:[
+ ["Southern India",78.1,9.9,"ancient India","nāraṅga","orange tree","Sanskrit has the word, probably from a Dravidian language of the south.","The exact Dravidian source is not known."],
+ ["Persia",51.7,32.65,"medieval","nārang","bitter orange","The fruit and its name head west."],
+ ["Baghdad",44.4,33.3,"medieval","nāranj","bitter orange","Arabic passes it to the Mediterranean."],
+ ["Sicily",13.36,38.12,"Middle Ages","arancia","orange","Italian loses the first n: “una narancia” sounds just like “un’arancia”."],
+ ["Paris",2.35,48.85,"1200s","pome orenge","orange fruit","French reshapes it, perhaps nudged by the town of Orange and by or, gold.","What pulled the vowel to “o” is debated."],
+ ["London",-0.1,51.5,"late 1300s","orange","the fruit","The colour is named after the fruit, in the 1500s."]]},
+{ w:"magazine", hook:"You are reading a warehouse.", src:"magazine", stops:[
+ ["Baghdad",44.4,33.3,"medieval","makhāzin","storehouses","The plural of makhzan, a place where things are laid up."],
+ ["Venice",12.33,45.44,"Middle Ages","magazzino","warehouse","Mediterranean trade brings the word to Italy."],
+ ["Paris",2.35,48.85,"1400s","magasin","warehouse","French still uses it for a shop."],
+ ["London",-0.1,51.5,"1580s","magazine","a store, often of arms","English uses it for stores, especially military ones."],
+ ["London",-0.1,51.5,"1731","magazine","a periodical","The Gentleman’s Magazine calls itself a storehouse of reading. The name sticks."]]},
+{ w:"zero", hook:"Zero and cipher are the same nothing.", src:"zero", stops:[
+ ["Northern India",80.9,26.8,"by the 600s","śūnya","empty; zero","Indian mathematicians treat emptiness as a number."],
+ ["Baghdad",44.4,33.3,"800s","ṣifr","empty; zero","Arabic translates the idea with its own word for empty."],
+ ["Pisa",10.4,43.72,"1202","zephirum","zero","Fibonacci, who learned the numerals in North Africa, writes it in Latin."],
+ ["Venice",12.33,45.44,"1400s","zero","zero","Italian wears zefiro down to zero."],
+ ["London",-0.1,51.5,"1598","zero","zero","English borrows it. It already had cipher from the same Arabic word."]]},
+{ w:"paradise", hook:"First, it was a wall.", src:"paradise", stops:[
+ ["Persepolis",52.9,29.93,"500s BC","paridaida","a walled enclosure","Old Iranian: “around” plus “to build a wall”. It named the great walled parks of Persia.","The Old Iranian form is reconstructed from related languages."],
+ ["Athens",23.73,37.98,"about 370 BC","parádeisos","a park","The soldier and writer Xenophon uses it for Persian parks."],
+ ["Alexandria",29.9,31.2,"200s BC","parádeisos","the garden of Eden","Greek translators of the Hebrew Bible choose it for Eden’s garden."],
+ ["Rome",12.5,41.9,"about 400","paradisus","Eden; heaven","The Latin Bible keeps it."],
+ ["London",-0.1,51.5,"Old English on","paradise","heaven; bliss","English has it early, and French paradis reinforces it."]]},
+{ w:"pyjamas", hook:"Daywear that went to bed.", src:"pajamas", stops:[
+ ["Persia",51.7,32.65,"medieval","pāy-jāma","leg garment","Pā is leg, jāma is clothing."],
+ ["Northern India",80.9,26.8,"1700s","pājāma","loose trousers","Hindi and Urdu use it for light drawstring trousers."],
+ ["Calcutta",88.36,22.57,"about 1800","pyjamas","loose trousers","The British in India take to wearing them."],
+ ["London",-0.1,51.5,"about 1870","pyjamas","sleeping suit","In Britain they become what you wear to bed."]]},
+{ w:"tycoon", hook:"A title made up to impress foreigners.", src:"tycoon", stops:[
+ ["China",113,34.7,"ancient China","dà jūn","great ruler","The two characters mean great and lord."],
+ ["Edo",139.7,35.68,"1850s","taikun","great lord","Japan’s government used it for the shogun in dealings with foreign powers."],
+ ["London",-0.1,51.5,"1860s","tycoon","an important person","Western visitors bring it home. In Washington, Lincoln’s secretaries called him the Tycoon."],
+ ["London",-0.1,51.5,"1900s","tycoon","a business magnate","It settles on the very rich and powerful."]]},
+{ w:"admiral", hook:"A sea lord with no sea in the name.", src:"admiral", stops:[
+ ["Baghdad",44.4,33.3,"900s","amīr al-umarāʼ","commander of commanders","A title for the chief of the army. Amīr means commander."],
+ ["Sicily",13.36,38.12,"1100s","amiratus","a high officer","The Norman kings of Sicily keep the Arabic title, and in time it goes with command of the fleet.","The often told “commander of the sea” source is doubted."],
+ ["Paris",2.35,48.85,"1200s","amiral","commander","Latin and French add the ending, and some forms gain a d, as if from admirari, to admire."],
+ ["London",-0.1,51.5,"about 1300","admiral","commander of a fleet","Gervase Alard is the first in England recorded with the rank at sea."]]},
+{ w:"tariff", hook:"It only meant telling people.", src:"tariff", stops:[
+ ["Baghdad",44.4,33.3,"medieval","taʿrīf","a notification","From a verb for making something known."],
+ ["Venice",12.33,45.44,"1300s","tariffa","a table of figures","Italian traders use it for lists of prices and calculations.","Which Italian port borrowed it first is not known."],
+ ["London",-0.1,51.5,"1590s","tariff","a table; a list of duties","English takes it for a reckoning table, then the official list of customs charges."],
+ ["London",-0.1,51.5,"1700s","tariff","a duty on goods","The list gives its name to the charge."]]}
 ];
 // Alphabetical, so the list stays findable as it grows.
 WORDS.sort((a,b)=>a.w.localeCompare(b.w));
